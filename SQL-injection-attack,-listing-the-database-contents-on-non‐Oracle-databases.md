@@ -4,3 +4,6 @@ The application has a login function, and the database contains a table that hol
 
 To solve the lab, log in as the administrator user.
 
+
+
+
