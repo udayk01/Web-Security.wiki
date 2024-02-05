@@ -6,7 +6,7 @@ To solve the lab, display the database version string.
 
 > Now we check which of the columns returns the text value using payload `UNION+SELECT+'a','b'#
 
-Finally used the payload UNION+SELECT+NULL,@@version# to retrieve the version
+Finally used the payload '+UNION+SELECT+@@version,+NULL# to retrieve the version
 
 ![image](https://github.com/udayk01/Web-Security/assets/52235763/8e2d4383-d844-445d-b567-760897fd9640)
 
