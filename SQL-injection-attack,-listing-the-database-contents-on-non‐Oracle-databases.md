@@ -12,6 +12,11 @@ To solve the lab, log in as the administrator user.
 
 ![image](https://github.com/udayk01/Web-Security/assets/52235763/c3970970-2a04-4995-bf90-0b7295aad89c)
 
+> users_qczzvu is the required table
+
+![image](https://github.com/udayk01/Web-Security/assets/52235763/5a43dc48-606a-4b63-91ee-5565b97fac9f)
+
+
 
 
 
