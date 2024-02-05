@@ -35,6 +35,22 @@ To solve the lab, log in as the administrator user.
 
 ![image](https://github.com/udayk01/Web-Security/assets/52235763/f99557f3-2027-4516-8fa9-71a8b32525ba)
 
+![image](https://github.com/udayk01/Web-Security/assets/52235763/77282967-da77-4c92-b112-c98a50cf2539)
+
+![image](https://github.com/udayk01/Web-Security/assets/52235763/86fd8b0c-73c7-4f97-92a4-cd9cd708fe3f)
+
+![image](https://github.com/udayk01/Web-Security/assets/52235763/7d70973b-6ad8-4942-a21c-cb8f42696410)
+
+![image](https://github.com/udayk01/Web-Security/assets/52235763/3fe68fe8-82f0-4729-83fb-43941bf06dfb)
+
+![image](https://github.com/udayk01/Web-Security/assets/52235763/e3cc8568-854e-4d64-b21f-33694bac85ab)
+
+> Login with the username administrator and password 0z426qu7ic262y0zdjrm which we retrieved after the attack.
+
+![image](https://github.com/udayk01/Web-Security/assets/52235763/d902a2ae-56d3-4139-942b-ee451887a0e3)
+
+
+
 
 
 
