@@ -5,3 +5,5 @@ To solve the lab, upload a basic PHP web shell and use it to exfiltrate the cont
 You can log in to your own account using the following credentials: wiener:peter
 
 ![image](https://github.com/udayk01/Web-Security/assets/52235763/a0a5d507-4fe4-4d08-a454-d1545d9a2a74)
+
+
