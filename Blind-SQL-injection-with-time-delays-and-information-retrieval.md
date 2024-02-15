@@ -32,10 +32,18 @@ Hence, we can make sure that password length is between 1-22 , characters in len
 
 From the performed attack we can conclude that the length of the password is 20 characters in length.
 
-![image](https://github.com/udayk01/Web-Security/assets/52235763/5bfa6468-e72a-4ac1-b4e7-c1037c4a80bc)
+![image](https://github.com/udayk01/Web-Security/assets/52235763/20fdda18-3472-424d-81bc-6946830ed3b6)
 
 ![image](https://github.com/udayk01/Web-Security/assets/52235763/aa624678-b3d1-4798-aa53-9256e55c73d7)
 
 ![image](https://github.com/udayk01/Web-Security/assets/52235763/98bd7466-8777-4564-bce2-85173e70bccd)
+
+After the attack is finished the resulting password is: 7n06x1yt4n356zq1w77t
+
+![image](https://github.com/udayk01/Web-Security/assets/52235763/be9be8ea-cf21-487d-981b-bc01fc9a618c)
+
+![image](https://github.com/udayk01/Web-Security/assets/52235763/cb0b5fc2-2c32-4961-b521-6d2f5ee435cb)
+
+
 
 
